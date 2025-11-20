@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: employee-management
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+
+logging:
+  config: classpath:logback-spring.xml   # explicit, optional
